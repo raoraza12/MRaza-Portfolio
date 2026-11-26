@@ -31,3 +31,6 @@ scratch_dossier.js
 
 
 .vercel
+
+# Environment variables
+.env
